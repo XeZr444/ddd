@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f1f8ff">
+<title>ถึงอาร์ม</title>
+<link rel="stylesheet" href="letter.css?v=youtube-3">
+</head>
+<body data-motion="auto" data-page="intro">
+<div class="wrap">
+<header><span class="brand">ถึงอาร์ม</span></header>
+<main class="intro-page" aria-labelledby="intro-title">
+<div class="intro-scene">
+<span class="intro-dot" aria-hidden="true">✧</span><span class="intro-dot" aria-hidden="true">✦</span>
+<p class="eyebrow" id="intro-title">จดหมายถึงอาร์ม</p>
+<button class="ready-hold" id="ready-hold" type="button" aria-describedby="hold-hint">
+<svg class="hold-meter" viewBox="0 0 126 126" aria-hidden="true"><circle class="hold-track" cx="63" cy="63" r="58"/><circle class="hold-fill" cx="63" cy="63" r="58" pathLength="1"/></svg>
+<span>พร้อม</span>
+</button>
+<p id="hold-hint">กดค้างไว้เพื่อเริ่ม</p>
+<p id="hold-status" class="sr-only" role="status"></p>
+<noscript><a class="page-button" href="stars.html">ไปหน้าเก็บดาว</a></noscript>
+</div>
+</main>
+</div>
+<aside class="yt-widget" aria-label="เพลงจาก YouTube">
+<button id="yt-launch" type="button" aria-controls="yt-panel" aria-expanded="false">♪ เพลง</button>
+<section id="yt-panel" class="yt-panel" aria-label="เครื่องเล่น YouTube" hidden>
+<div class="yt-bar"><strong>เพลงจาก YouTube</strong><button id="yt-close" type="button">ย่อและพัก</button></div>
+<div class="yt-video" id="yt-video"><div id="yt-player"></div></div>
+<p id="yt-status" role="status"></p>
+<div class="yt-controls"><button id="yt-play" type="button" disabled>เล่น</button>
+<button id="yt-expand" type="button" aria-pressed="false" disabled>ขยาย</button>
+<label for="yt-volume">เสียง <output id="yt-level">35%</output></label><input id="yt-volume" type="range" min="0" max="100" value="35" disabled></div>
+</section></aside>
+<script src="youtube-widget.js?v=2"></script>
+<script src="letter.js?v=music-2"></script>
+</body></html>

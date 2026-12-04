@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f1f8ff">
+<title>สำหรับอาร์ม</title>
+<link rel="stylesheet" href="letter.css?v=youtube-3">
+</head>
+<body data-motion="auto" data-page="0">
+<div class="wrap">
+<header><span class="brand">ถึงอาร์ม</span></header>
+<main>
+<section class="hero" id="hero" aria-labelledby="title"><div class="copy"><p class="eyebrow">หน้าที่ 1 จาก 4</p><h1 id="title">อาร์ม เค้าขอโทษนะ</h1><p>มีบางอย่างที่เค้าอยากบอกอาร์มไว้ ไม่ต้องรีบอ่านนะ ถ้าพร้อมแล้ว ลากดาวทั้งสามดวงลงกระเป๋านะ</p><nav aria-label="หน้าของจดหมาย"><ol class="journey"><li><span aria-current="page">เก็บดาว</span></li><li><span>จับคู่การ์ด</span></li><li><span>เปิดซอง</span></li><li><span>อ่านจดหมาย</span></li></ol></nav><div id="collect-panel" class="chapter">
+
+<p class="drag-hint" id="drag-hint">ลากดาวลงกระเป๋า หรือแตะดาวแล้วแตะกระเป๋าก็ได้</p><p class="star-progress" role="status" id="star-progress">เก็บดาวแล้ว 0 / 3 ดวง</p>
+<a class="page-button" id="next-game" href="match.html" hidden>ไปจับคู่การ์ด</a>
+</div>
+</div><div class="stage constellation-stage star-playground" role="group" aria-label="ท้องฟ้ากับกระเป๋าเก็บดาว" aria-describedby="drag-hint">
+<div class="night-stars" id="night-stars"></div><div class="moon"></div><div id="sky-spark" class="sky-spark"></div>
+<svg class="constellation" viewBox="0 0 320 230" aria-hidden="true">
+<path class="chart-orbit" d="M35 115a125 89 0 1 0 250 0a125 89 0 1 0-250 0"/>
+<path class="star-route" d="M65 159L151 69L254 127"/>
+<path class="star-link star-link-a" pathLength="1" d="M65 159L151 69"/>
+<path class="star-link star-link-b" pathLength="1" d="M151 69L254 127"/>
+<g class="chart-star" data-star="0" transform="translate(65 159)"><circle r="25"/><path d="M0-15Q1-2 15 0Q1 2 0 15Q-1 2-15 0Q-1-2 0-15Z"/></g>
+<g class="chart-star" data-star="1" transform="translate(151 69)"><circle r="25"/><path d="M0-15Q1-2 15 0Q1 2 0 15Q-1 2-15 0Q-1-2 0-15Z"/></g>
+<g class="chart-star" data-star="2" transform="translate(254 127)"><circle r="25"/><path d="M0-15Q1-2 15 0Q1 2 0 15Q-1 2-15 0Q-1-2 0-15Z"/></g>
+</svg>
+<div class="stars" role="group" aria-label="ดาวสามดวง">
+<button type="button" class="star-pick" aria-label="เลือกดาวดวงที่ 1" aria-pressed="false" data-note="เค้าขอโทษที่ทำให้อาร์มเสียใจ"><span aria-hidden="true">✧</span></button>
+<button type="button" class="star-pick" aria-label="เลือกดาวดวงที่ 2" aria-pressed="false" data-note="เค้ายังเป็นห่วงอาร์มนะ"><span aria-hidden="true">✧</span></button>
+<button type="button" class="star-pick" aria-label="เลือกดาวดวงที่ 3" aria-pressed="false" data-note="ขอบคุณสำหรับช่วงเวลาที่เราเคยมีกัน"><span aria-hidden="true">✧</span></button>
+</div>
+<button type="button" id="star-bag" class="star-bag" aria-label="กระเป๋าเก็บดาว ยังไม่มีดาว">
+<svg viewBox="0 0 88 76" aria-hidden="true"><path d="M31 23v-5a13 13 0 0 1 26 0v5" fill="none" stroke="#d8bd81" stroke-width="5"/><path d="M17 23h54l7 41q1 6-6 6H16q-7 0-6-6Z" fill="#e5cc98" stroke="#a98751" stroke-width="2"/><path d="M23 28h42l5 33H18Z" stroke="#ac8c59" stroke-dasharray="2 3" fill="none"/><path d="M44 34q1 9 9 10q-8 1-9 10q-1-9-9-10q8-1 9-10" fill="#815f34"/></svg>
+<span id="bag-count" aria-hidden="true">0 / 3</span>
+</button></div></section>
+</main>
+<footer><span>ถึงอาร์ม จากเค้า</span></footer></div>
+<aside class="yt-widget" aria-label="เพลงจาก YouTube">
+<button id="yt-launch" type="button" aria-controls="yt-panel" aria-expanded="false">♪ เพลง</button>
+<section id="yt-panel" class="yt-panel" aria-label="เครื่องเล่น YouTube" hidden>
+<div class="yt-bar"><strong>เพลงจาก YouTube</strong><button id="yt-close" type="button">ย่อและพัก</button></div>
+<div class="yt-video" id="yt-video"><div id="yt-player"></div></div>
+<p id="yt-status" role="status"></p>
+<div class="yt-controls"><button id="yt-play" type="button" disabled>เล่น</button>
+<button id="yt-expand" type="button" aria-pressed="false" disabled>ขยาย</button>
+<label for="yt-volume">เสียง <output id="yt-level">35%</output></label><input id="yt-volume" type="range" min="0" max="100" value="35" disabled></div>
+</section></aside>
+<script src="youtube-widget.js?v=2"></script>
+<script src="letter.js?v=music-2"></script>
+</body></html>
